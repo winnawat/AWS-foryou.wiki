@@ -1,5 +1,5 @@
 # AWS-foryou
-### # AWS-foryou helps you decide which AWS instance to use for your machine learning project. Input your algorithm, dataset, and your choice of constraints, be it time or budget, and AWS-foryou will help you decide which instance best suits your needs.
+### AWS-foryou helps you decide which AWS instance to use for your machine learning project. Input your algorithm, dataset, and your choice of constraints, be it time or budget, and AWS-foryou will help you decide which instance best suits your needs.
 ---
 # Motivation
 ### There are tens of thousands of possible instances on Amazon Web Services and it can be difficult deciding which one to choose.  AWS-foryou would help a potential AWS user choose the best instance for a given project.
