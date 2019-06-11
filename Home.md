@@ -14,4 +14,4 @@
 ### To use AWS-foryou a person would pip install the package, run "aws_foryou.aws-foryou" which would run a benchmark algorithm on the users machine as well as running the users algorithm on small portions of the users dataset.  AWS-for you would then return a table of instances, projected time to completions and cost.  The user would then sort this table to find the instance that best fits their criteria.
 ---
 # Examples
-
+### See the example notebook 
